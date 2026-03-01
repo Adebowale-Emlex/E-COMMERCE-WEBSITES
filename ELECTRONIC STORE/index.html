@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronics Store</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>⚡ TechHub</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Laptops</a></li>
+                <li><a href="#">Phones</a></li>
+                <li><a href="#">Accessories</a></li>
+                <li><a href="#">Deals</a></li>
+            </ul>
+            <div class="nav-actions">
+                <input type="text" placeholder="Search products..." class="search-input">
+                <a href="#" class="cart-icon">🛒 <span class="cart-count">0</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Latest Tech at Your Fingertips</h2>
+                <p>Discover cutting-edge electronics and gadgets</p>
+                <button class="cta-btn">Explore Now</button>
+            </div>
+        </section>
+
+        <section class="deals">
+            <h3>Hot Deals 🔥</h3>
+            <div class="deals-grid">
+                <!-- Deal items will be added here -->
+            </div>
+        </section>
+
+        <section class="products">
+            <h3>All Products</h3>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="laptops">Laptops</button>
+                <button class="filter-btn" data-category="phones">Phones</button>
+                <button class="filter-btn" data-category="accessories">Accessories</button>
+            </div>
+            <div class="product-grid">
+                <!-- Products will be added dynamically -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <p>Your trusted electronics store</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="#">Terms</a>
+                <a href="#">Privacy</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <p>📱 📧 🌐</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 TechHub. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Delivery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>🍔 QuickEats</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Offers</a></li>
+                <li><a href="#">Track Order</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="login-btn">Login</button>
+                <a href="#" class="cart-icon">🛒 <span class="cart-count">0</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Delicious Food, Delivered Fast</h2>
+                <p>Order from your favorite restaurants</p>
+                <div class="search-container">
+                    <input type="text" placeholder="Enter your delivery address" class="address-input">
+                    <button class="search-btn">Find Food</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories">
+            <h3>What's on your mind?</h3>
+            <div class="category-slider">
+                <div class="category-item" data-category="pizza">🍕 Pizza</div>
+                <div class="category-item" data-category="burger">🍔 Burgers</div>
+                <div class="category-item" data-category="sushi">🍣 Sushi</div>
+                <div class="category-item" data-category="pasta">🍝 Pasta</div>
+                <div class="category-item" data-category="dessert">🍰 Desserts</div>
+                <div class="category-item" data-category="drinks">🥤 Drinks</div>
+            </div>
+        </section>
+
+        <section class="restaurants">
+            <h3>Popular Restaurants</h3>
+            <div class="restaurant-grid">
+                <!-- Restaurants will be added dynamically -->
+            </div>
+        </section>
+
+        <section class="menu">
+            <h3>Menu Items</h3>
+            <div class="filter-tags">
+                <button class="tag active" data-filter="all">All</button>
+                <button class="tag" data-filter="veg">🥗 Vegetarian</button>
+                <button class="tag" data-filter="non-veg">🍗 Non-Veg</button>
+                <button class="tag" data-filter="bestseller">⭐ Bestseller</button>
+            </div>
+            <div class="menu-grid">
+                <!-- Menu items will be added dynamically -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>QuickEats</h4>
+                <p>Fast, reliable food delivery</p>
+            </div>
+            <div class="footer-section">
+                <h4>Company</h4>
+                <a href="#">About</a>
+                <a href="#">Careers</a>
+                <a href="#">Partner</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Email: support@quickeats.com</p>
+                <p>Phone: 1-800-FOOD</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 QuickEats. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
